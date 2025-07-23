@@ -3,12 +3,24 @@
 
 ## Create a  Virtual Environment in Visual Studio
 
-* Open  Visual Studio
+* Open Visual Studio
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/877b8b17-0302-47b3-b680-f62b881bdc6f" />
 
 
-<img width="1502" height="856" alt="image" src="https://github.com/user-attachments/assets/877b8b17-0302-47b3-b680-f62b881bdc6f" />
+* Open Command Pallet (View > Comand Pallet) and search for - Python:Create Environment
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/a1958467-a0d8-47ab-9f99-324389a5e3f8" />
+
+* Create a workspace - Create a workspace
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/affbb4a7-d863-40ae-bb3b-98a980375c26" />
+
+* To create a new virtual environment, create a folder on your local (C:\Git) for example
+* Virtual environments are simply directories on  your system (want them in a location that is logical - like the location of a python project that requires this environment
+1. Open up the command prompt
+2. Navigate into the new directory
+3. Rename dev to REST-API
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/9013012d-c910-4c04-ba42-2eff4751a976" />
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/5b38ab40-f333-40d0-80db-41ac1184f501" />
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/4448116d-3715-4310-b6f6-868847ecc92e" />
 
 
-* Open Command Pallet and search for Python:Create Environment
-<img width="966" height="585" alt="image" src="https://github.com/user-attachments/assets/a1958467-a0d8-47ab-9f99-324389a5e3f8" />
 
