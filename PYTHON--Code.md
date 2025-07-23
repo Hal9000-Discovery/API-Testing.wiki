@@ -41,9 +41,23 @@
 * Usually install all dependencies into a virtual environment using a 'requirements.txt' file
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/b4d3f3ab-e696-4ac6-b4d4-82c75a90eb73" />
 
-### Install Flask Server
+### Install Flask Server - in activated virtual environment
 1. Open up terminal in VS Code
-2. Type pip install Flask
-<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/df412599-d294-4d29-9f60-d3fd329a560c" />
+2. Type pip install Flask  : **python -m pip install flask**
+3. Change interpreter in Visual Studio
+4. Choose the recommended one
+5. To run the flask server in VS Code - need the last slide - snippet of code
+<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/df412599-d294-4d29-9f60-d3fd329a560c" />
+<img width="1349" height="656" alt="image" src="https://github.com/user-attachments/assets/9fb126e8-f895-453e-87a2-6edcd255920c" />
+<img width="1404" height="961" alt="image" src="https://github.com/user-attachments/assets/11028e5d-6522-4482-ab04-78b6801d09dd" />
+<img width="1446" height="965" alt="image" src="https://github.com/user-attachments/assets/835f4fb4-de0c-4a1b-b635-4cd9fa440e96" />
+<img width="613" height="461" alt="image" src="https://github.com/user-attachments/assets/57a40f24-e8a4-41ef-acfa-162273e231d5" />
+
+
+
+
+
+
+
 
 
