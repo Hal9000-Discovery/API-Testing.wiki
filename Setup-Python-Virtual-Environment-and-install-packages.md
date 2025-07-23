@@ -1,5 +1,5 @@
 # Python and Visual Studio
-
+This page describes what is required to create a virtual environment in VS Code and how to install packages into the environment
 
 ## Create a Virtual Environment in Visual Studio
 
@@ -34,11 +34,13 @@
 
 ### How to Deactivate a virtual environment 
 1. Type in powershell : **deactivate**
+
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/dcb749bf-775b-4189-81d1-55b03636a834" />
 
 
 ## How to install packages into virtual environment (Flask)
 * Usually install all dependencies into a virtual environment using a 'requirements.txt' file
+
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/b4d3f3ab-e696-4ac6-b4d4-82c75a90eb73" />
 
 ### Install Flask Server - in activated virtual environment
@@ -47,12 +49,24 @@
 3. Change interpreter in Visual Studio
 4. Choose the recommended one
 5. To run the flask server in VS Code - need the last slide - snippet of code
+6. Need to create a root which is essentially an end point
+7. This is kind of a location on our API that we can go to get some kind of data
+
 <img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/df412599-d294-4d29-9f60-d3fd329a560c" />
 <img width="1349" height="656" alt="image" src="https://github.com/user-attachments/assets/9fb126e8-f895-453e-87a2-6edcd255920c" />
 <img width="1404" height="961" alt="image" src="https://github.com/user-attachments/assets/11028e5d-6522-4482-ab04-78b6801d09dd" />
 <img width="1446" height="965" alt="image" src="https://github.com/user-attachments/assets/835f4fb4-de0c-4a1b-b635-4cd9fa440e96" />
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/57a40f24-e8a4-41ef-acfa-162273e231d5" />
 
+
+8. Root is waht comes after  the /  in the url
+9. Run the server
+10. Go to command prompt in Python and type : **Python main.py**
+11. The  main.py file should exist outside your virtual environment
+12. The development Flask Server has been started up
+
+<img width="1044" height="718" alt="image" src="https://github.com/user-attachments/assets/a5f7630b-6baa-4a55-b0bd-94a84e8a094a" />
+<img width="1383" height="998" alt="image" src="https://github.com/user-attachments/assets/6f3c7287-f824-45ce-8fc4-7f6ed4e9c065" />
 
 
 
