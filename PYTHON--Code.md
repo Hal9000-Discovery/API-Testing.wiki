@@ -21,7 +21,7 @@
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/5b38ab40-f333-40d0-80db-41ac1184f501" />
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/4448116d-3715-4310-b6f6-868847ecc92e" />
 
-### How to Activate a  virtual environment ###
+### How to Activate a  virtual environment 
 1. Need to activate the virtual environment by running : **env\Scripts\activate**
 2. Type in powershell : **Get-ExecutionPolicy**
 3. Check if the policy is **Restricted** or not
@@ -32,11 +32,18 @@
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/003f6737-3c09-49db-9739-848b53e47809" />
 
 
-### How to Deactivate a virtual environment  ###
+### How to Deactivate a virtual environment 
 1. Type in powershell : **deactivate**
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/dcb749bf-775b-4189-81d1-55b03636a834" />
 
 
+## How to install packages into virtual environment (Flask)
+* Usually install all dependencies into a virtual environment using a 'requirements.txt' file
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/b4d3f3ab-e696-4ac6-b4d4-82c75a90eb73" />
 
+### Install Flask Server
+1. Open up terminal in VS Code
+2. Type pip install Flask
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/df412599-d294-4d29-9f60-d3fd329a560c" />
 
 
