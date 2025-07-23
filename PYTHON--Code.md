@@ -1,7 +1,7 @@
 # Python and Visual Studio
 
 
-## Create a  Virtual Environment in Visual Studio
+## Create a Virtual Environment in Visual Studio
 
 * Open Visual Studio
 * Open Command Pallet (View > Comand Pallet) and search for - Python:Create Environment
@@ -21,14 +21,20 @@
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/5b38ab40-f333-40d0-80db-41ac1184f501" />
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/4448116d-3715-4310-b6f6-868847ecc92e" />
 
-4. Need to activate the virtual environment by running : **env\Scripts\activate**
-5. Type in powershell : **Get-ExecutionPolicy**
-6. Check if the policy is **Restricted** or not
-7. Set execution policy to **Unrestricted**
+### How to Activate a  virtual environment ###
+1. Need to activate the virtual environment by running : **env\Scripts\activate**
+2. Type in powershell : **Get-ExecutionPolicy**
+3. Check if the policy is **Restricted** or not
+4. Set execution policy to **Unrestricted**
 
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/220d3863-06e2-49cd-bb1a-ee773321c126" />
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/c5a76880-8a6d-47f4-a56d-f54863f49ba6" />
 <img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/003f6737-3c09-49db-9739-848b53e47809" />
+
+
+### How to Deactivate a virtual environment  ###
+1. Type in powershell : **deactivate**
+<img width="950" height="800" alt="image" src="https://github.com/user-attachments/assets/dcb749bf-775b-4189-81d1-55b03636a834" />
 
 
 
